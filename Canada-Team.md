@@ -2,9 +2,10 @@ Here are the members of the Telenav mapping team which are involved in Canada Pr
 
 | Name        | OSM username           | 
 | ------------- |-------------|  
-| Ina Humeniuc | [inah_telenav](http://www.openstreetmap.org/user/inah_telenav) | 
-| Olivia Pasca | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
-| Corina Govor | [corinag_telenav](http://www.openstreetmap.org/user/corinag_telenav) | 
-| Daniela Rus | [danielar_telenav](http://www.openstreetmap.org/user/danielar_telenav) | 
-| Ionut Radu | [ionutr2_telenav](http://www.openstreetmap.org/user/ionutr2_telenav) | 
+| **Ina Humeniuc | [inah_telenav](http://www.openstreetmap.org/user/inah_telenav) | 
+| **Olivia Pasca | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
+| **Corina Govor | [corinag_telenav](http://www.openstreetmap.org/user/corinag_telenav) | 
+| **Daniela Rus | [danielar_telenav](http://www.openstreetmap.org/user/danielar_telenav) | 
+| **Ionut Radu | [ionutr2_telenav](http://www.openstreetmap.org/user/ionutr2_telenav) | 
 
+**former mappers
